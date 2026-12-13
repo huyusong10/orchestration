@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "stage-grand",
+  "performance": {
+    "timing": 0.82,
+    "gate": 0.889,
+    "release": 0.58
+  },
+  "mix": {
+    "room": 0.865,
+    "air_db": 2.37,
+    "presence_db": -2.06,
+    "warmth_db": 2.26,
+    "gains": {
+      "melody": 2.26,
+      "short": 2.33,
+      "wind": 2.47,
+      "lowwind": 1.27,
+      "mallets": 1.48,
+      "harp": 1.96,
+      "brass": -0.55,
+      "heavy": 1.16,
+      "reed": 1.92,
+      "bass": 3.34,
+      "drums": 1.63,
+      "metal": 0.63,
+      "timp": 1.43,
+      "snare": 1.94,
+      "choir": 5.68,
+      "strings": -0.87
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "firsts",
+        "violin1"
+      ],
+      "layers": [],
+      "intensity": 0.92,
+      "freedom": 0.21
+    },
+    "verse": {
+      "leads": [
+        "clarinet",
+        "solo",
+        "oboe"
+      ],
+      "layers": [],
+      "intensity": 0.82,
+      "freedom": 0.46
+    },
+    "build": {
+      "leads": [
+        "violin1",
+        "firsts"
+      ],
+      "layers": [],
+      "intensity": 0.97,
+      "freedom": 0.27
+    },
+    "chorus": {
+      "leads": [
+        "violin1",
+        "firsts"
+      ],
+      "layers": [],
+      "intensity": 1.043,
+      "freedom": 0.22
+    },
+    "bridge": {
+      "leads": [
+        "cellosolo",
+        "solo",
+        "clarinet"
+      ],
+      "layers": [],
+      "intensity": 0.93,
+      "freedom": 0.31
+    },
+    "quiet": {
+      "leads": [
+        "piano",
+        "solo"
+      ],
+      "layers": [],
+      "intensity": 0.72,
+      "freedom": 0.16
+    },
+    "finale": {
+      "leads": [
+        "violin1",
+        "firsts"
+      ],
+      "layers": [],
+      "intensity": 1.13,
+      "freedom": 0.28
+    },
+    "coda": {
+      "leads": [
+        "firsts",
+        "violin1"
+      ],
+      "layers": [],
+      "intensity": 1.018,
+      "freedom": 0.28
+    }
+  },
+  "concert": {
+    "grandeur": 0.93,
+    "agility": 0.96,
+    "brilliance": 0.93,
+    "warmth": 0.68,
+    "drama": 0.93,
+    "intimacy": 0.37,
+    "drive": 0.94,
+    "polyphony": 0.93,
+    "color": 0.95,
+    "contrast": 0.87,
+    "choir": 0
+  }
+}

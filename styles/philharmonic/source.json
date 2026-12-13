@@ -1,0 +1,12 @@
+{
+  "parent": "stage-grand",
+  "parent_sha256": "c18f78d42df8d84c1d3b78e29f8c71a3fbcb021444c8ae9bc8930df7f5ac1009",
+  "brief": "沿用《spiral》V6 的音乐会编配。钢琴与双竖琴在原有引子内呈示主题，按乐句轮换弦乐、木管、铜管与钢琴，让出弱起与换气。",
+  "reference_project": "spiral-v6",
+  "review": [
+    "序奏与主歌的交接",
+    "重复副歌的主奏与低弦",
+    "钢琴弱奏与最后全奏"
+  ],
+  "unresolved": []
+}

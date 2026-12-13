@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "title": "spiral · 舞台序曲 V3",
+  "composer": "HIROYA HIRAI / LONGMAN",
+  "style": "stage-light",
+  "seed": 731,
+  "melody": "octave",
+  "backend": "hybrid",
+  "arrangements": {
+    "stage-light": {
+      "script": true,
+      "sections": {
+        "prologue": {
+          "leads": [
+            "piano"
+          ],
+          "intensity": 0.76,
+          "freedom": 0.25,
+          "layers": [
+            "harp"
+          ]
+        },
+        "curtain": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.03,
+          "freedom": 0.25,
+          "layers": [
+            "bass_steps",
+            "skipping",
+            "sparkle",
+            "harp"
+          ]
+        },
+        "verse-1": {
+          "leads": [
+            "clarinet"
+          ],
+          "intensity": 0.83,
+          "freedom": 0.25,
+          "layers": [
+            "pizzicato",
+            "harp",
+            "answer"
+          ]
+        },
+        "climb-1": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 0.9,
+          "freedom": 0.25,
+          "layers": [
+            "bass_steps",
+            "pedal",
+            "harp",
+            "answer"
+          ]
+        },
+        "refrain-1": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 0.89,
+          "freedom": 0.25,
+          "layers": [
+            "bass_steps",
+            "skipping",
+            "harp",
+            "sparkle",
+            "answer",
+            "echo",
+            "shimmer"
+          ]
+        },
+        "response-1": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 0.94,
+          "freedom": 0.25
+        },
+        "turn": {
+          "leads": [
+            "flute"
+          ],
+          "intensity": 0.75,
+          "freedom": 0.25
+        },
+        "verse-2": {
+          "leads": [
+            "solo"
+          ],
+          "intensity": 0.95,
+          "freedom": 0.25,
+          "layers": [
+            "pizzicato",
+            "keys",
+            "answer"
+          ]
+        },
+        "climb-2": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.01,
+          "freedom": 0.25,
+          "layers": [
+            "bass_steps",
+            "skipping",
+            "pedal",
+            "answer",
+            "shimmer"
+          ]
+        },
+        "refrain-2": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1,
+          "freedom": 0.25,
+          "layers": [
+            "bass_steps",
+            "skipping",
+            "sparkle",
+            "harp",
+            "answer",
+            "shimmer"
+          ]
+        },
+        "response-2": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.03,
+          "freedom": 0.25,
+          "layers": [
+            "bass_steps",
+            "skipping",
+            "pedal",
+            "sparkle",
+            "answer",
+            "harp"
+          ]
+        },
+        "bridge": {
+          "leads": [
+            "cello"
+          ],
+          "intensity": 0.85,
+          "freedom": 0.25,
+          "layers": [
+            "keys",
+            "harp",
+            "answer"
+          ]
+        },
+        "dialogue": {
+          "leads": [
+            "clarinet"
+          ],
+          "intensity": 1.03,
+          "freedom": 0.25,
+          "layers": [
+            "bass_steps",
+            "skipping",
+            "answer",
+            "harp"
+          ]
+        },
+        "hush": {
+          "leads": [
+            "solo"
+          ],
+          "intensity": 0.68,
+          "freedom": 0.25
+        },
+        "final": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.08,
+          "freedom": 0.25,
+          "layers": [
+            "bass_steps",
+            "brass",
+            "skipping",
+            "sparkle",
+            "drums",
+            "echo",
+            "shimmer"
+          ]
+        },
+        "coda": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1,
+          "freedom": 0.25
+        },
+        "resolve": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 0.9,
+          "freedom": 0.25,
+          "layers": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "pastoral-winds",
+  "performance": {
+    "gate": 0.941,
+    "timing": 0.81,
+    "release": 0.83
+  },
+  "mix": {
+    "room": 0.67,
+    "air_db": -0.3,
+    "gains": {
+      "wind": -0.67,
+      "reed": 1.6,
+      "harp": -0.46
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "oboe",
+        "flute"
+      ],
+      "layers": [
+        "reed_choir"
+      ],
+      "intensity": 0.79,
+      "freedom": 0.16
+    },
+    "verse": {
+      "leads": [
+        "flute",
+        "clarinet"
+      ],
+      "layers": [
+        "reed_choir"
+      ],
+      "intensity": 0.67,
+      "freedom": 0.36
+    },
+    "build": {
+      "leads": [
+        "oboe",
+        "flute"
+      ],
+      "layers": [
+        "reed_choir",
+        "pizzicato",
+        "harp"
+      ],
+      "intensity": 0.85,
+      "freedom": 0.5
+    },
+    "chorus": {
+      "leads": [
+        "oboe",
+        "flute"
+      ],
+      "layers": [
+        "reed_choir",
+        "pizzicato",
+        "harp"
+      ],
+      "intensity": 0.93,
+      "freedom": 0.19
+    },
+    "bridge": {
+      "leads": [
+        "flute",
+        "clarinet"
+      ],
+      "layers": [
+        "reed_choir"
+      ],
+      "intensity": 0.77,
+      "freedom": 0.62
+    },
+    "quiet": {
+      "leads": [
+        "flute",
+        "clarinet"
+      ],
+      "layers": [
+        "reed_choir"
+      ],
+      "intensity": 0.54,
+      "freedom": 0.18
+    },
+    "finale": {
+      "leads": [
+        "oboe",
+        "flute"
+      ],
+      "layers": [
+        "reed_choir",
+        "pizzicato",
+        "harp"
+      ],
+      "intensity": 1.08,
+      "freedom": 0.32
+    },
+    "coda": {
+      "leads": [
+        "flute",
+        "clarinet"
+      ],
+      "layers": [
+        "reed_choir"
+      ],
+      "intensity": 0.72,
+      "freedom": 0.2
+    }
+  }
+}

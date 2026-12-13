@@ -1,0 +1,119 @@
+{
+  "parent": "acg-symphonic",
+  "parent_sha256": "f0db70da8569d71685d6a078667f8f1cf674d2bcb8317d0d96434306a391060b",
+  "brief": "灵动，明亮，木管回应，拨弦主歌",
+  "changes": [
+    {
+      "path": "mix.air_db",
+      "value": 0.93,
+      "reason": "air_pct"
+    },
+    {
+      "path": "mix.gains.bass",
+      "value": 0.72,
+      "reason": "low_pct"
+    },
+    {
+      "path": "performance.release",
+      "value": 0.68,
+      "reason": "onsets_per_s"
+    },
+    {
+      "path": "mix.gains.short",
+      "value": 1.32,
+      "reason": "onsets_per_s"
+    },
+    {
+      "path": "sections.quiet.intensity",
+      "value": 0.495,
+      "reason": "contrast_db"
+    },
+    {
+      "path": "performance.gate",
+      "value": 0.85,
+      "reason": "灵动"
+    },
+    {
+      "path": "performance.release",
+      "value": 0.58,
+      "reason": "灵动"
+    },
+    {
+      "path": "mix.gains.short",
+      "value": 2.8,
+      "reason": "灵动"
+    },
+    {
+      "path": "mix.room",
+      "value": 0.76,
+      "reason": "灵动"
+    },
+    {
+      "path": "mix.air_db",
+      "value": 1.65,
+      "reason": "明亮"
+    },
+    {
+      "path": "mix.gains.wind",
+      "value": 3,
+      "reason": "木管回应"
+    },
+    {
+      "path": "mix.gains.reed",
+      "value": 1.6,
+      "reason": "木管回应"
+    },
+    {
+      "path": "sections.verse.layers",
+      "value": [
+        "pizzicato",
+        "harp",
+        "answer"
+      ],
+      "reason": "拨弦主歌"
+    }
+  ],
+  "unresolved": [],
+  "reference": {
+    "sha256": "13dcba3851f1c207a6d4ae2b7d0285fe986144dd64e0197b35b729368fe21fb9",
+    "region_s": [
+      8.0,
+      24.0
+    ],
+    "measures": {
+      "low_pct": 35.98,
+      "presence_pct": 7.6,
+      "air_pct": 0.53,
+      "contrast_db": 7.0,
+      "onsets_per_s": 6.2,
+      "side_mid_db": -5.47
+    },
+    "windows": [
+      {
+        "start_s": 8.0,
+        "low_pct": 33.22,
+        "presence_pct": 7.94,
+        "air_pct": 0.5,
+        "contrast_db": 4.37,
+        "onsets_per_s": 6.0
+      },
+      {
+        "start_s": 16.0,
+        "low_pct": 38.82,
+        "presence_pct": 7.26,
+        "air_pct": 0.56,
+        "contrast_db": 9.95,
+        "onsets_per_s": 6.4
+      }
+    ],
+    "title": "舞台 (初音ミクシンフォニー5周年テーマ曲)",
+    "performers": "東京フィルハーモニー交響楽団, 初音ミク"
+  },
+  "listening_notes": [
+    "保留轻短弓和钢琴切分，利用独奏空隙写木管回应。",
+    "收低连续铃鼓与钟琴，补足低弦，降低中高频的拥挤感。",
+    "附点节拍和四拍段落均试听。曲目专属的弱起与终止式留在作品中。"
+  ],
+  "review": "已对照《舞台》的指定选段、同主题《灯舟》与《spiral》V3，保留短弓的颗粒和高低声部轮换。",
+  "approved_sha256": "019e7def7f17614a7499758878ca1d460ebe50aa50f854e4e0e7f120315ef802"
+}

@@ -1,0 +1,114 @@
+{
+  "parent": "concert-piano",
+  "parent_sha256": "4373d47a45cecd7f083e5f7c9b0725a3ad69f8a4029b3b4e83f7b3786b9ddd2c",
+  "brief": "古风音乐会。古琴与古筝交接主奏，保留原旋律、和声、速度及段落。叠录表现摇指、按滑与泛音，弱段让古琴独奏。",
+  "changes": [
+    {
+      "path": "phrasing",
+      "value": "duet",
+      "reason": "古琴与古筝按乐句交接，弱奏独白，副歌齐奏。"
+    },
+    {
+      "path": "performance",
+      "value": {
+        "gate": 0.941,
+        "release": 1.006,
+        "timing": 0.555
+      },
+      "reason": "按弦、止音与乐句之间的余韵。"
+    },
+    {
+      "path": "mix",
+      "value": {
+        "room": 1.194,
+        "air_db": 0.71,
+        "presence_db": -1.24,
+        "warmth_db": 1.49,
+        "gains": {
+          "guqin": 0.25,
+          "guzheng": 0.272
+        }
+      },
+      "reason": "区分中低音琴身与古筝指甲触弦的高频。"
+    },
+    {
+      "path": "sections",
+      "value": {
+        "intro": {
+          "leads": [
+            "guqin",
+            "guzheng"
+          ],
+          "layers": [],
+          "intensity": 0.817,
+          "freedom": 0
+        },
+        "verse": {
+          "leads": [
+            "guqin",
+            "guzheng"
+          ],
+          "layers": [],
+          "intensity": 0.941,
+          "freedom": 0.04
+        },
+        "build": {
+          "leads": [
+            "guzheng",
+            "guqin"
+          ],
+          "layers": [],
+          "intensity": 0.99,
+          "freedom": 0.18
+        },
+        "chorus": {
+          "leads": [
+            "guzheng",
+            "guqin"
+          ],
+          "layers": [],
+          "intensity": 1.067,
+          "freedom": 0.04
+        },
+        "bridge": {
+          "leads": [
+            "guqin",
+            "guzheng"
+          ],
+          "layers": [],
+          "intensity": 0.958,
+          "freedom": 0.204
+        },
+        "quiet": {
+          "leads": [
+            "guqin"
+          ],
+          "layers": [],
+          "intensity": 0.788,
+          "freedom": 0
+        },
+        "finale": {
+          "leads": [
+            "guzheng"
+          ],
+          "layers": [],
+          "intensity": 1.205,
+          "freedom": 0.14
+        },
+        "coda": {
+          "leads": [
+            "guzheng",
+            "guqin"
+          ],
+          "layers": [],
+          "intensity": 1.026,
+          "freedom": 0.084
+        }
+      },
+      "reason": "第一遍副歌就展开声部，间奏缩短交接，尾声回到双琴。"
+    }
+  ],
+  "unresolved": [],
+  "review": "《灯舟》6/8 拍的大拍保持清楚。《spiral》首段按原弱起换到古筝，第二轮古琴穿插下行与上行答句，弱奏回归古琴。尾声的摇指已收短，重现开头音型。采样经过移调与共鸣处理，高音按弦仍有模拟痕迹。",
+  "approved_sha256": "c4e8062753a521194b102f8e561f236970bf2790d2fabd6ab618e874b846c3ff"
+}

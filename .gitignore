@@ -1,0 +1,25 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+build/
+outputs/
+.DS_Store
+
+.ruff_cache/
+
+# Local credentials and working media
+.env
+.env.*
+!.env.example
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aiff
+*.sf2
+
+# Working copies of the artwork published under artwork/astral-philharmonic/
+/assets/header.png
+/assets/header2.png
+/assets/logo.png

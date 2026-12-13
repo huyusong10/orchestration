@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "id": "epic-cinematic",
+  "performance": {
+    "gate": 0.965,
+    "timing": 0.67,
+    "release": 0.94
+  },
+  "mix": {
+    "room": 1.07,
+    "air_db": -0.35,
+    "gains": {
+      "brass": 1.4,
+      "bass": 1.1,
+      "drums": 1,
+      "timp": 1.6,
+      "short": 0.8,
+      "fanfare": 1.5
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "horns",
+        "cello"
+      ],
+      "layers": [
+        "pedal",
+        "bass_steps",
+        "brass",
+        "drums"
+      ],
+      "intensity": 0.94,
+      "freedom": 0.31
+    },
+    "verse": {
+      "leads": [
+        "cello",
+        "horn"
+      ],
+      "layers": [
+        "pedal",
+        "bass_steps",
+        "canopy"
+      ],
+      "intensity": 0.74,
+      "freedom": 0.46
+    },
+    "build": {
+      "leads": [
+        "horns",
+        "violin1"
+      ],
+      "layers": [
+        "bass_steps",
+        "pedal",
+        "drums",
+        "brass"
+      ],
+      "intensity": 0.97,
+      "freedom": 0.37
+    },
+    "chorus": {
+      "leads": [
+        "horns",
+        "violin1"
+      ],
+      "layers": [
+        "brass",
+        "bass_steps",
+        "drums",
+        "canopy",
+        "echo",
+        "pedal"
+      ],
+      "intensity": 1.03,
+      "freedom": 0.24
+    },
+    "bridge": {
+      "leads": [
+        "cello",
+        "horn"
+      ],
+      "layers": [
+        "bass_steps",
+        "canopy",
+        "brass"
+      ],
+      "intensity": 0.84,
+      "freedom": 0.55
+    },
+    "quiet": {
+      "leads": [
+        "horn",
+        "solo"
+      ],
+      "layers": [
+        "canopy",
+        "harp"
+      ],
+      "intensity": 0.5,
+      "freedom": 0.2
+    },
+    "finale": {
+      "leads": [
+        "violin1"
+      ],
+      "layers": [
+        "pedal",
+        "canopy",
+        "bass_steps",
+        "skipping",
+        "brass",
+        "drums",
+        "echo"
+      ],
+      "intensity": 1.18,
+      "freedom": 0.22
+    },
+    "coda": {
+      "leads": [
+        "horns"
+      ],
+      "layers": [
+        "brass",
+        "drums",
+        "pedal",
+        "canopy"
+      ],
+      "intensity": 1,
+      "freedom": 0.1
+    }
+  }
+}

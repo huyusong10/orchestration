@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "title": "MapleStory",
+  "composer": "StudioEIM",
+  "style": "philharmonic",
+  "seed": 1231,
+  "backend": "portable",
+  "melody": "octave",
+  "arrangements": {
+    "philharmonic": {
+      "overrides": {
+        "ensemble": {
+          "register": "source",
+          "density": 0.49,
+          "clearance": 3,
+          "lead_db": 0.5
+        },
+        "sections": {
+          "intro": {
+            "leads": [
+              "piano",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "verse": {
+            "leads": [
+              "clarinet",
+              "oboe",
+              "solo",
+              "piano"
+            ],
+            "freedom": 0
+          },
+          "build": {
+            "leads": [
+              "solo",
+              "flute",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "chorus": {
+            "leads": [
+              "flute",
+              "solo",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "bridge": {
+            "leads": [
+              "cellosolo",
+              "oboe",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "quiet": {
+            "leads": [
+              "piano",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "finale": {
+            "leads": [
+              "violin1",
+              "flute",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "coda": {
+            "leads": [
+              "clarinet",
+              "piano"
+            ],
+            "freedom": 0
+          }
+        },
+        "mix": {
+          "room": 0.67
+        }
+      },
+      "sections": {
+        "intro-1": {
+          "intensity": 0.78
+        },
+        "verse-9": {
+          "intensity": 0.815
+        },
+        "chorus-17": {
+          "intensity": 0.95
+        },
+        "chorus-25": {
+          "intensity": 0.99
+        },
+        "build-33": {
+          "intensity": 1.0
+        },
+        "verse-41": {
+          "intensity": 0.85
+        },
+        "build-49": {
+          "intensity": 0.92
+        },
+        "bridge-57": {
+          "intensity": 0.845
+        },
+        "quiet-65": {
+          "intensity": 0.73
+        },
+        "verse-73": {
+          "intensity": 0.864
+        },
+        "build-81": {
+          "intensity": 0.964
+        },
+        "bridge-89": {
+          "intensity": 0.98
+        },
+        "bridge-97": {
+          "intensity": 0.97
+        },
+        "quiet-105": {
+          "intensity": 0.76
+        },
+        "build-113": {
+          "intensity": 0.82
+        },
+        "chorus-121": {
+          "intensity": 0.99
+        },
+        "verse-129": {
+          "intensity": 0.93
+        },
+        "build-137": {
+          "intensity": 1.015
+        },
+        "chorus-145": {
+          "intensity": 1.06
+        },
+        "chorus-153": {
+          "intensity": 1.07
+        },
+        "finale-161": {
+          "intensity": 1.115
+        },
+        "bridge-169": {
+          "intensity": 0.825
+        },
+        "finale-177": {
+          "intensity": 0.949
+        },
+        "coda-185": {
+          "intensity": 0.76
+        },
+        "coda-193": {
+          "intensity": 0.67
+        }
+      }
+    },
+    "acg-symphonic": {
+      "overrides": {
+        "ensemble": {
+          "register": "source",
+          "density": 0.645,
+          "clearance": 2,
+          "lead_db": 0.42
+        },
+        "sections": {
+          "intro": {
+            "leads": [
+              "cellosolo",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "verse": {
+            "leads": [
+              "solo",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "build": {
+            "leads": [
+              "violin1",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "chorus": {
+            "leads": [
+              "violin1",
+              "firsts"
+            ],
+            "freedom": 0
+          },
+          "bridge": {
+            "leads": [
+              "clarinet",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "quiet": {
+            "leads": [
+              "cellosolo",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "finale": {
+            "leads": [
+              "firsts",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "coda": {
+            "leads": [
+              "cellosolo",
+              "solo"
+            ],
+            "freedom": 0
+          }
+        }
+      },
+      "sections": {
+        "intro-1": {
+          "intensity": 0.78
+        },
+        "verse-9": {
+          "intensity": 0.815
+        },
+        "chorus-17": {
+          "intensity": 0.95
+        },
+        "chorus-25": {
+          "intensity": 0.99
+        },
+        "build-33": {
+          "intensity": 1.0
+        },
+        "verse-41": {
+          "intensity": 0.85
+        },
+        "build-49": {
+          "intensity": 0.92
+        },
+        "bridge-57": {
+          "intensity": 0.845
+        },
+        "quiet-65": {
+          "intensity": 0.73
+        },
+        "verse-73": {
+          "intensity": 0.864
+        },
+        "build-81": {
+          "intensity": 0.964
+        },
+        "bridge-89": {
+          "intensity": 0.98
+        },
+        "bridge-97": {
+          "intensity": 0.97
+        },
+        "quiet-105": {
+          "intensity": 0.76
+        },
+        "build-113": {
+          "intensity": 0.82
+        },
+        "chorus-121": {
+          "intensity": 0.99
+        },
+        "verse-129": {
+          "intensity": 0.93
+        },
+        "build-137": {
+          "intensity": 1.015
+        },
+        "chorus-145": {
+          "intensity": 1.06
+        },
+        "chorus-153": {
+          "intensity": 1.07
+        },
+        "finale-161": {
+          "intensity": 1.115
+        },
+        "bridge-169": {
+          "intensity": 0.825
+        },
+        "finale-177": {
+          "intensity": 0.949
+        },
+        "coda-185": {
+          "intensity": 0.76
+        },
+        "coda-193": {
+          "intensity": 0.67
+        }
+      }
+    }
+  }
+}

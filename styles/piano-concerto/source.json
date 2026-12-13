@@ -1,0 +1,31 @@
+{
+  "parent": "concert-piano",
+  "parent_sha256": "4373d47a45cecd7f083e5f7c9b0725a3ad69f8a4029b3b4e83f7b3786b9ddd2c",
+  "brief": "钢琴协奏，主旋律由三角钢琴承担，完整弦乐团加入。首次副歌前收束，弱奏回到钢琴，终段合流。",
+  "changes": [
+    {
+      "path": "phrasing",
+      "value": "concerto",
+      "reason": "钢琴贯穿全曲，弦乐按乐句进退。"
+    },
+    {
+      "path": "mix",
+      "value": {
+        "room": 1.095,
+        "air_db": 1.16,
+        "presence_db": -1.62,
+        "warmth_db": 1.2,
+        "gains": {
+          "piano": 0.7,
+          "strings": 0.66,
+          "cello": 0.52,
+          "bass": -1.25
+        }
+      },
+      "reason": "前景保留钢琴的触键，琴弓和琴箱在稍远的声场内回应。"
+    }
+  ],
+  "unresolved": [],
+  "review": "《spiral》在首个副歌前停顿，钢琴弱起后才合流。小提琴接句时减薄右手高音，桥段能分辨两位弦乐独奏者，弱奏和最后和弦回到纯钢琴。用《灯舟》对照了 6/8 拍的短和弦与复合拍重音。两曲均已回读。",
+  "approved_sha256": "7cb415fbc46c042f95c15d3459639e4ddc097b133278ee644b80aca9b2372a2f"
+}

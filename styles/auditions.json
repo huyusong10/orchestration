@@ -1,0 +1,210 @@
+{
+  "acg-symphonic": {
+    "profile": "00a3dd65efc51744c0f34bfc341ef45095cb5da722b57265a8e4674d3d818b93",
+    "base": "922f3670f9d779f6",
+    "recording": "a59a9997fae52eb8a904d8cd9e7b63813e9c38412e8155bfc8fde816c4713b05",
+    "measures": {
+      "low_pct": 10.87,
+      "presence_pct": 10.95,
+      "air_pct": 0.09,
+      "contrast_db": 7.13,
+      "onsets_per_s": 6.46,
+      "side_mid_db": -4.38
+    }
+  },
+  "baroque-drive": {
+    "profile": "ed37f78e7650293d0077a42db3d97a645334841558bc45efbb00d30a657f6ff9",
+    "base": "922f3670f9d779f6",
+    "recording": "7ae17c06a67daadabdba51d5a4f2b818b3c8b87184ebc604392b06947e4bbbbd",
+    "measures": {
+      "low_pct": 14.52,
+      "presence_pct": 11.73,
+      "air_pct": 0.11,
+      "contrast_db": 6.26,
+      "onsets_per_s": 6.64,
+      "side_mid_db": -4.13
+    }
+  },
+  "clockwork": {
+    "profile": "36f431b864f7730a67ec220933986a57f50af5869a66c4ec45eb424f5616e2c2",
+    "base": "922f3670f9d779f6",
+    "recording": "6ebf1823e9905e83fef51d39a9d6c0bb54d1100b147d7613027686b802a65ff2",
+    "measures": {
+      "low_pct": 11.22,
+      "presence_pct": 1.74,
+      "air_pct": 0.0,
+      "contrast_db": 11.09,
+      "onsets_per_s": 6.23,
+      "side_mid_db": -5.37
+    }
+  },
+  "epic-cinematic": {
+    "profile": "0b9ed863ae38c75e176573d9f8da5931b43d7e70bfa8c08e9ce9e71b376fa66a",
+    "base": "922f3670f9d779f6",
+    "recording": "101c624b9e43f22ef095ea8ae5e71bfad5875256c82ae04490bd3f6876d4953b",
+    "measures": {
+      "low_pct": 31.81,
+      "presence_pct": 3.57,
+      "air_pct": 0.05,
+      "contrast_db": 8.04,
+      "onsets_per_s": 6.27,
+      "side_mid_db": -5.69
+    }
+  },
+  "fantasy-adventure": {
+    "profile": "d77c1816133b006895eb6712fcff2c5ef06bda46a5631c438b54f266adb465d9",
+    "base": "922f3670f9d779f6",
+    "recording": "7a34a00ab0d1c12c3cef108f6ffe2d290be2530faef341cd5c368112584a7295",
+    "measures": {
+      "low_pct": 9.13,
+      "presence_pct": 6.18,
+      "air_pct": 0.07,
+      "contrast_db": 7.09,
+      "onsets_per_s": 6.03,
+      "side_mid_db": -6.47
+    }
+  },
+  "impressionist": {
+    "profile": "befb6c16caadeb1bb3fce55e39dfb9349d847dabdac0332fa4e77d71a923ba11",
+    "base": "922f3670f9d779f6",
+    "recording": "065898f29c955c7fe56478af2a01b5a6770561c4fff7c878e7a0bf0a48bfef6b",
+    "measures": {
+      "low_pct": 0.86,
+      "presence_pct": 0.67,
+      "air_pct": 0.05,
+      "contrast_db": 7.15,
+      "onsets_per_s": 6.32,
+      "side_mid_db": -7.38
+    }
+  },
+  "intimate-chamber": {
+    "profile": "323ae34aa72eb0d7d5a5d74c5a18311a269cac6c4657b40bb4497e5958e6b42f",
+    "base": "922f3670f9d779f6",
+    "recording": "10f4a8f3f0f207bef729eafffc8af080b6ff442844a2470b2839b71f054a36c9",
+    "measures": {
+      "low_pct": 7.74,
+      "presence_pct": 9.62,
+      "air_pct": 0.05,
+      "contrast_db": 6.56,
+      "onsets_per_s": 6.24,
+      "side_mid_db": -5.54
+    }
+  },
+  "pastoral-winds": {
+    "profile": "3d62268e71c07bde2f0c8fe4afd950b34de6535fed0168d429e59ee73b60d187",
+    "base": "922f3670f9d779f6",
+    "recording": "2257b08be4edaddf12d148923cbc6ef5a6e547633717533c15ef83675a5362ae",
+    "measures": {
+      "low_pct": 9.28,
+      "presence_pct": 0.3,
+      "air_pct": 0.0,
+      "contrast_db": 6.19,
+      "onsets_per_s": 5.62,
+      "side_mid_db": -9.33
+    }
+  },
+  "piano-nocturne": {
+    "profile": "e28e6f24f0b4f221c81e0bbf2b3c4aa67f46043ed552f2ebcfc69f6bc44c21a0",
+    "base": "922f3670f9d779f6",
+    "recording": "5cbec14d845fe855ec92eaada33436c82d9811f46c8e025b0eb1ac14c76ac71c",
+    "measures": {
+      "low_pct": 14.22,
+      "presence_pct": 4.22,
+      "air_pct": 0.0,
+      "contrast_db": 8.59,
+      "onsets_per_s": 5.92,
+      "side_mid_db": 0.35
+    }
+  },
+  "romantic-strings": {
+    "profile": "daa5540cc695f9d4fd51938ab99b6d04720851da8ef991b1221b939d0d44ccf9",
+    "base": "922f3670f9d779f6",
+    "recording": "8c7fdeb7a9e4c7cd5a714194e53e15c019c812e82e793fe9fd904c8b54c89e07",
+    "measures": {
+      "low_pct": 23.82,
+      "presence_pct": 9.11,
+      "air_pct": 0.07,
+      "contrast_db": 5.94,
+      "onsets_per_s": 6.72,
+      "side_mid_db": -4.35
+    }
+  },
+  "stage-light": {
+    "profile": "019e7def7f17614a7499758878ca1d460ebe50aa50f854e4e0e7f120315ef802",
+    "base": "922f3670f9d779f6",
+    "recording": "dd16c3f520e0f99944a38cfe6e394f13ac7e76c9621e0d67b70bb1f1a4af1b10",
+    "measures": {
+      "low_pct": 29.11,
+      "presence_pct": 6.13,
+      "air_pct": 0.16,
+      "contrast_db": 8.49,
+      "onsets_per_s": 6.13,
+      "side_mid_db": -5.14
+    }
+  },
+  "stage-grand": {
+    "profile": "c18f78d42df8d84c1d3b78e29f8c71a3fbcb021444c8ae9bc8930df7f5ac1009",
+    "base": "922f3670f9d779f6",
+    "recording": "6f496d118113833ec93239fdce1168e85df2a462107d7bbb34827105592b8b95",
+    "measures": {
+      "low_pct": 28.1,
+      "presence_pct": 5.91,
+      "air_pct": 0.14,
+      "contrast_db": 6.55,
+      "onsets_per_s": 6.23,
+      "side_mid_db": -5.04
+    }
+  },
+  "philharmonic": {
+    "profile": "92f435d26bb2c16a96a19e15fe6597fdd7d0ff86d350f8ea72d8bf5f7f4810d3",
+    "base": "922f3670f9d779f6",
+    "recording": "97807968a3c4c44023337a36f83a63ac225b98370831956c3dc42d7edfc7cdfe",
+    "measures": {
+      "low_pct": 15.08,
+      "presence_pct": 9.49,
+      "air_pct": 0.14,
+      "contrast_db": 6.22,
+      "onsets_per_s": 6.35,
+      "side_mid_db": -4.37
+    }
+  },
+  "concert-piano": {
+    "profile": "4373d47a45cecd7f083e5f7c9b0725a3ad69f8a4029b3b4e83f7b3786b9ddd2c",
+    "base": "922f3670f9d779f6",
+    "recording": "403c775ed5a3937d498925851d335f9c88327560ead44858f5408f8c1179de4a",
+    "measures": {
+      "low_pct": 26.93,
+      "presence_pct": 1.67,
+      "air_pct": 0.0,
+      "contrast_db": 14.07,
+      "onsets_per_s": 6.54,
+      "side_mid_db": -2.31
+    }
+  },
+  "qin-zheng": {
+    "profile": "673dfbe6b355aae8d15186c65701bce2a7cc089d2c724ccbecacf3b67334fc9f",
+    "base": "922f3670f9d779f6",
+    "recording": "11afcacc17884261bca1756b0a2a2908dbb0b9fe483b96579bb2655e41e09dcb",
+    "measures": {
+      "low_pct": 9.23,
+      "presence_pct": 6.22,
+      "air_pct": 0.03,
+      "contrast_db": 10.43,
+      "onsets_per_s": 5.94,
+      "side_mid_db": -12.23
+    }
+  },
+  "piano-concerto": {
+    "profile": "7cb415fbc46c042f95c15d3459639e4ddc097b133278ee644b80aca9b2372a2f",
+    "base": "922f3670f9d779f6",
+    "recording": "4d567c639be2a3bbd51ad56e9c44eb36e13b0af30f45f61b252116820bdb5dd6",
+    "measures": {
+      "low_pct": 23.95,
+      "presence_pct": 2.25,
+      "air_pct": 0.01,
+      "contrast_db": 12.93,
+      "onsets_per_s": 6.81,
+      "side_mid_db": -2.36
+    }
+  }
+}

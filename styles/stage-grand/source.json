@@ -1,0 +1,160 @@
+{
+  "parent": "stage-light",
+  "parent_sha256": "019e7def7f17614a7499758878ca1d460ebe50aa50f854e4e0e7f120315ef802",
+  "brief": "灵动，层次丰富，前段即以大编制展开，句末收放，木管回应，华丽，史诗",
+  "changes": [
+    {
+      "path": "mix.air_db",
+      "value": 0.87,
+      "reason": "air_pct"
+    },
+    {
+      "path": "mix.gains.bass",
+      "value": 0.45,
+      "reason": "low_pct"
+    },
+    {
+      "path": "performance.release",
+      "value": 0.65,
+      "reason": "onsets_per_s"
+    },
+    {
+      "path": "mix.gains.short",
+      "value": 1.67,
+      "reason": "onsets_per_s"
+    },
+    {
+      "path": "performance.gate",
+      "value": 0.85,
+      "reason": "灵动"
+    },
+    {
+      "path": "performance.release",
+      "value": 0.58,
+      "reason": "灵动"
+    },
+    {
+      "path": "mix.gains.short",
+      "value": 2.8,
+      "reason": "灵动"
+    },
+    {
+      "path": "mix.room",
+      "value": 0.76,
+      "reason": "灵动"
+    },
+    {
+      "path": "mix.gains.wind",
+      "value": 3,
+      "reason": "木管回应"
+    },
+    {
+      "path": "mix.gains.reed",
+      "value": 1.6,
+      "reason": "木管回应"
+    }
+  ],
+  "unresolved": [],
+  "reference": {
+    "sha256": "64283ff943353f8b401cb1853bcabd6f5fbee24f9fa3e0162f8a9daeb83557ae",
+    "region_s": [
+      58.0,
+      87.0
+    ],
+    "measures": {
+      "low_pct": 33.02,
+      "presence_pct": 9.01,
+      "air_pct": 0.51,
+      "contrast_db": 4.3,
+      "onsets_per_s": 6.52,
+      "side_mid_db": -5.39
+    },
+    "windows": [
+      {
+        "start_s": 58.0,
+        "low_pct": 33.57,
+        "presence_pct": 6.23,
+        "air_pct": 0.51,
+        "contrast_db": 4.11,
+        "onsets_per_s": 6.25
+      },
+      {
+        "start_s": 66.0,
+        "low_pct": 30.94,
+        "presence_pct": 11.35,
+        "air_pct": 0.67,
+        "contrast_db": 4.18,
+        "onsets_per_s": 6.38
+      },
+      {
+        "start_s": 74.0,
+        "low_pct": 33.41,
+        "presence_pct": 8.99,
+        "air_pct": 0.32,
+        "contrast_db": 4.49,
+        "onsets_per_s": 7.12
+      },
+      {
+        "start_s": 82.0,
+        "low_pct": 34.94,
+        "presence_pct": 8.98,
+        "air_pct": 0.56,
+        "contrast_db": 3.99,
+        "onsets_per_s": 5.84
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "id": "acg-symphonic",
+      "distance": 0.6442,
+      "measures": {
+        "low_pct": 26.63,
+        "presence_pct": 7.36,
+        "air_pct": 0.21,
+        "contrast_db": 7.37,
+        "onsets_per_s": 6.08,
+        "side_mid_db": -4.82
+      }
+    },
+    {
+      "id": "stage-light",
+      "distance": 0.7617,
+      "measures": {
+        "low_pct": 29.11,
+        "presence_pct": 6.13,
+        "air_pct": 0.16,
+        "contrast_db": 8.49,
+        "onsets_per_s": 6.13,
+        "side_mid_db": -5.14
+      }
+    },
+    {
+      "id": "romantic-strings",
+      "distance": 0.8487,
+      "measures": {
+        "low_pct": 23.82,
+        "presence_pct": 9.11,
+        "air_pct": 0.07,
+        "contrast_db": 5.94,
+        "onsets_per_s": 6.72,
+        "side_mid_db": -4.35
+      }
+    }
+  ],
+  "automatic_parent": false,
+  "interpretation": {
+    "reference": "東京フィルハーモニー交響楽団、初音ミク / SPiCa (横浜夜公演演奏)",
+    "prior_reference": "舞台",
+    "resolved": [
+      "层次丰富",
+      "前段即以大编制展开",
+      "句末收放",
+      "华丽",
+      "史诗"
+    ],
+    "notes": "根据试听增加音乐会乐句配器、独立分部和切分。速度由作品设定，见 STYLE.md。母带与参考录音使用不同演奏及音源。"
+  },
+  "review": "《灯舟》的复合拍由低弦和木管维持，末小节收在延音上。《spiral》用同一句与 stage-light 和 epic-cinematic 等响度对照。保留短弓和向上抬起的弱拍，加强第一轮低音，缩短铜管重音并减少铃鼓。合唱可选，连续副歌的局部让位由作品完成。",
+  "approved_sha256": "c18f78d42df8d84c1d3b78e29f8c71a3fbcb021444c8ae9bc8930df7f5ac1009"
+}

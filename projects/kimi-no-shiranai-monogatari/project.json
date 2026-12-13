@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "title": "君の知らない物語",
+  "composer": "柊優花",
+  "style": "philharmonic",
+  "seed": 1235,
+  "backend": "portable",
+  "melody": "octave",
+  "arrangements": {
+    "philharmonic": {
+      "overrides": {
+        "ensemble": {
+          "register": "source",
+          "density": 0.726,
+          "clearance": 3,
+          "lead_db": 1.36
+        },
+        "sections": {
+          "intro": {
+            "leads": [
+              "piano",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "build": {
+            "leads": [
+              "solo",
+              "oboe",
+              "firsts"
+            ],
+            "freedom": 0
+          },
+          "verse": {
+            "leads": [
+              "clarinet",
+              "solo",
+              "flute"
+            ],
+            "freedom": 0
+          },
+          "chorus": {
+            "leads": [
+              "violin1",
+              "solo",
+              "firsts"
+            ],
+            "freedom": 0
+          },
+          "bridge": {
+            "leads": [
+              "solo",
+              "flute"
+            ],
+            "freedom": 0
+          },
+          "quiet": {
+            "leads": [
+              "piano",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "finale": {
+            "leads": [
+              "firsts",
+              "violin1",
+              "trumpet"
+            ],
+            "freedom": 0
+          },
+          "coda": {
+            "leads": [
+              "solo",
+              "piano",
+              "firsts"
+            ],
+            "freedom": 0
+          }
+        },
+        "mix": {
+          "room": 0.69
+        }
+      },
+      "sections": {
+        "intro-1": {
+          "intensity": 0.8
+        },
+        "build-7": {
+          "intensity": 0.95
+        },
+        "chorus-11": {
+          "intensity": 1.05
+        },
+        "verse-21": {
+          "intensity": 0.87
+        },
+        "chorus-45": {
+          "intensity": 1.045
+        },
+        "chorus-53": {
+          "intensity": 1.09
+        },
+        "verse-69": {
+          "intensity": 0.88
+        },
+        "chorus-95": {
+          "intensity": 1.08
+        },
+        "build-121": {
+          "intensity": 0.98
+        },
+        "quiet-157": {
+          "intensity": 0.76
+        },
+        "build-173": {
+          "intensity": 0.985
+        },
+        "chorus-181": {
+          "intensity": 1.0
+        },
+        "chorus-189": {
+          "intensity": 1.1
+        },
+        "finale-197": {
+          "intensity": 1.15
+        },
+        "finale-205": {
+          "intensity": 1.175
+        },
+        "coda-213": {
+          "intensity": 0.96
+        },
+        "coda-221": {
+          "intensity": 0.84
+        },
+        "coda-229": {
+          "intensity": 0.74
+        }
+      }
+    },
+    "acg-symphonic": {
+      "overrides": {
+        "ensemble": {
+          "register": "source",
+          "density": 0.881,
+          "clearance": 2,
+          "lead_db": 1.3
+        },
+        "sections": {
+          "intro": {
+            "leads": [
+              "solo",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "build": {
+            "leads": [
+              "violin1",
+              "firsts"
+            ],
+            "freedom": 0
+          },
+          "verse": {
+            "leads": [
+              "solo",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "chorus": {
+            "leads": [
+              "firsts",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "bridge": {
+            "leads": [
+              "violin1",
+              "flute"
+            ],
+            "freedom": 0
+          },
+          "quiet": {
+            "leads": [
+              "cellosolo",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "finale": {
+            "leads": [
+              "firsts",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "coda": {
+            "leads": [
+              "violin1",
+              "solo"
+            ],
+            "freedom": 0
+          }
+        }
+      },
+      "sections": {
+        "intro-1": {
+          "intensity": 0.8
+        },
+        "build-7": {
+          "intensity": 0.95
+        },
+        "chorus-11": {
+          "intensity": 1.05
+        },
+        "verse-21": {
+          "intensity": 0.87
+        },
+        "chorus-45": {
+          "intensity": 1.045
+        },
+        "chorus-53": {
+          "intensity": 1.09
+        },
+        "verse-69": {
+          "intensity": 0.88
+        },
+        "chorus-95": {
+          "intensity": 1.08
+        },
+        "build-121": {
+          "intensity": 0.98
+        },
+        "quiet-157": {
+          "intensity": 0.76
+        },
+        "build-173": {
+          "intensity": 0.985
+        },
+        "chorus-181": {
+          "intensity": 1.0
+        },
+        "chorus-189": {
+          "intensity": 1.1
+        },
+        "finale-197": {
+          "intensity": 1.15
+        },
+        "finale-205": {
+          "intensity": 1.175
+        },
+        "coda-213": {
+          "intensity": 0.96
+        },
+        "coda-221": {
+          "intensity": 0.84
+        },
+        "coda-229": {
+          "intensity": 0.74
+        }
+      }
+    }
+  }
+}

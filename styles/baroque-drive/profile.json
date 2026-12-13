@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "id": "baroque-drive",
+  "performance": {
+    "gate": 0.8,
+    "timing": 0.44,
+    "release": 0.45
+  },
+  "mix": {
+    "room": 0.48,
+    "air_db": 0.22,
+    "gains": {
+      "cello": 1.37,
+      "short": -1.4
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "violin1",
+        "solo"
+      ],
+      "layers": [
+        "continuo"
+      ],
+      "intensity": 0.79,
+      "freedom": 0.16
+    },
+    "verse": {
+      "leads": [
+        "solo",
+        "violin2"
+      ],
+      "layers": [
+        "continuo"
+      ],
+      "intensity": 0.67,
+      "freedom": 0.36
+    },
+    "build": {
+      "leads": [
+        "violin1",
+        "solo"
+      ],
+      "layers": [
+        "continuo",
+        "skipping"
+      ],
+      "intensity": 0.85,
+      "freedom": 0.5
+    },
+    "chorus": {
+      "leads": [
+        "violin1",
+        "solo"
+      ],
+      "layers": [
+        "continuo",
+        "skipping"
+      ],
+      "intensity": 0.93,
+      "freedom": 0.19
+    },
+    "bridge": {
+      "leads": [
+        "solo",
+        "violin2"
+      ],
+      "layers": [
+        "continuo"
+      ],
+      "intensity": 0.77,
+      "freedom": 0.62
+    },
+    "quiet": {
+      "leads": [
+        "solo",
+        "violin2"
+      ],
+      "layers": [
+        "continuo"
+      ],
+      "intensity": 0.54,
+      "freedom": 0.18
+    },
+    "finale": {
+      "leads": [
+        "violin1",
+        "solo"
+      ],
+      "layers": [
+        "continuo",
+        "skipping"
+      ],
+      "intensity": 1.08,
+      "freedom": 0.32
+    },
+    "coda": {
+      "leads": [
+        "solo",
+        "violin2"
+      ],
+      "layers": [
+        "continuo"
+      ],
+      "intensity": 0.72,
+      "freedom": 0.2
+    }
+  }
+}

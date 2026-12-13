@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "title": "spiral · 弦乐主奏 V5",
+  "style": "philharmonic",
+  "seed": 1227,
+  "backend": "portable",
+  "melody": "octave",
+  "composer": "HIROYA HIRAI / LONGMAN",
+  "arrangements": {
+    "philharmonic": {
+      "script": true,
+      "sections": {
+        "prologue": {
+          "leads": [
+            "cellosolo"
+          ],
+          "intensity": 0.82
+        },
+        "verse-1": {
+          "leads": [
+            "cellosolo"
+          ],
+          "intensity": 0.89
+        },
+        "climb-1": {
+          "leads": [
+            "celli"
+          ],
+          "intensity": 0.985
+        },
+        "refrain-1": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.056
+        },
+        "response-1": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.066
+        },
+        "turn": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 0.95
+        },
+        "verse-2": {
+          "leads": [
+            "solo"
+          ],
+          "intensity": 0.967
+        },
+        "climb-2": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.01
+        },
+        "refrain-2": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.085
+        },
+        "response-2": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.11
+        },
+        "bridge": {
+          "leads": [
+            "cellosolo"
+          ],
+          "intensity": 0.998
+        },
+        "dialogue": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.033
+        },
+        "hush": {
+          "leads": [
+            "solo"
+          ],
+          "intensity": 0.845
+        },
+        "final": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.14
+        },
+        "coda": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.09
+        },
+        "resolve": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.02
+        }
+      },
+      "overrides": {
+        "performance": {
+          "timing": 0.78,
+          "gate": 0.822,
+          "release": 0.69
+        },
+        "mix": {
+          "room": 0.766,
+          "air_db": 2.26,
+          "presence_db": -1.72,
+          "warmth_db": 1.88,
+          "gains": {
+            "melody": 3.05,
+            "short": 2.17,
+            "wind": 0.18,
+            "lowwind": -0.5,
+            "mallets": -1.86,
+            "harp": 1.08,
+            "brass": -1.92,
+            "heavy": -0.03,
+            "reed": -0.1,
+            "bass": 5.08,
+            "drums": 3.17,
+            "metal": 0.0,
+            "timp": 1.71,
+            "snare": 2.83,
+            "choir": 5.68,
+            "strings": 0.87,
+            "fanfare": 0,
+            "piano": 0,
+            "cello": 1.12
+          }
+        },
+        "phrasing": "section",
+        "concert": {
+          "grandeur": 0.89,
+          "agility": 0.91,
+          "brilliance": 0.82,
+          "warmth": 0.83,
+          "drama": 0.87,
+          "intimacy": 0.63,
+          "drive": 0.89,
+          "polyphony": 0.815,
+          "color": 0.84,
+          "contrast": 0.92,
+          "choir": 0
+        },
+        "ensemble": null
+      }
+    }
+  }
+}

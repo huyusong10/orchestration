@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "impressionist",
+  "performance": {
+    "gate": 0.99,
+    "timing": 1.24,
+    "release": 1.05
+  },
+  "mix": {
+    "room": 1.18,
+    "air_db": 0.85,
+    "gains": {
+      "harp": 1.3,
+      "wind": -1.2,
+      "bells": -2
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "clarinet",
+        "flute"
+      ],
+      "layers": [
+        "ripples",
+        "reed_choir"
+      ],
+      "intensity": 0.79,
+      "freedom": 0.16
+    },
+    "verse": {
+      "leads": [
+        "flute",
+        "oboe"
+      ],
+      "layers": [
+        "ripples",
+        "reed_choir"
+      ],
+      "intensity": 0.67,
+      "freedom": 0.36
+    },
+    "build": {
+      "leads": [
+        "clarinet",
+        "flute"
+      ],
+      "layers": [
+        "ripples",
+        "canopy",
+        "shimmer",
+        "reed_choir"
+      ],
+      "intensity": 0.85,
+      "freedom": 0.5
+    },
+    "chorus": {
+      "leads": [
+        "clarinet",
+        "flute"
+      ],
+      "layers": [
+        "ripples",
+        "canopy",
+        "shimmer",
+        "reed_choir"
+      ],
+      "intensity": 0.93,
+      "freedom": 0.19
+    },
+    "bridge": {
+      "leads": [
+        "flute",
+        "oboe"
+      ],
+      "layers": [
+        "ripples",
+        "reed_choir"
+      ],
+      "intensity": 0.77,
+      "freedom": 0.62
+    },
+    "quiet": {
+      "leads": [
+        "flute",
+        "oboe"
+      ],
+      "layers": [
+        "ripples"
+      ],
+      "intensity": 0.54,
+      "freedom": 0.18
+    },
+    "finale": {
+      "leads": [
+        "clarinet",
+        "flute"
+      ],
+      "layers": [
+        "ripples",
+        "canopy",
+        "shimmer",
+        "reed_choir"
+      ],
+      "intensity": 1.08,
+      "freedom": 0.32
+    },
+    "coda": {
+      "leads": [
+        "flute",
+        "oboe"
+      ],
+      "layers": [
+        "ripples"
+      ],
+      "intensity": 0.72,
+      "freedom": 0.2
+    }
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "key": "Eb",
+  "meter": "4/4",
+  "bpm": 122,
+  "sections": [
+    {
+      "id": "prologue",
+      "kind": "intro",
+      "bars": [
+        [
+          "Eb",
+          "Eb3 Bb3 Eb3 Eb4 Eb3 Bb3 Eb3 Bb3"
+        ],
+        [
+          "Eb/D",
+          "D3 Bb3 D3 Eb4 D3 Bb3 D3 Bb3"
+        ],
+        [
+          "Cm7",
+          "C3 Bb3 C3 Eb4 C3 Bb3 C3 Bb3"
+        ],
+        [
+          "Abadd9",
+          "Ab2 Bb3 Ab2 Bb2 Ab3 Ab3 Ab3 Ab3"
+        ]
+      ]
+    },
+    {
+      "id": "verse-1",
+      "kind": "verse",
+      "bars": [
+        [
+          "Eb",
+          "Ab3 G3:0.875 .:0.125 F3:0.625 .:0.125 F3:0.25 G3 Eb3:1"
+        ],
+        [
+          "Bb/D",
+          "_:0.5 .:1 Bb2 Ab3 Ab3 Ab3 Ab3"
+        ],
+        [
+          "Cm7",
+          "Ab3 G3:1 F3:1 G3 Eb3:1"
+        ],
+        [
+          "Abadd9",
+          ".:1.5 Bb2 Ab3 Ab3 Ab3 Ab3"
+        ],
+        [
+          "Eb",
+          "G3:2 . Bb2 G3 F3"
+        ],
+        [
+          "Bb/D",
+          "_:1 G3 F3 D3:1 Bb2 Eb3"
+        ],
+        [
+          "Cm7",
+          "_:1.5 .:2 Bb2"
+        ],
+        [
+          "Abadd9",
+          "Eb3 Eb3:1 F3:1 G3:1 ."
+        ]
+      ]
+    },
+    {
+      "id": "climb-1",
+      "kind": "build",
+      "bars": [
+        [
+          "Cm7",
+          ".:1.25 Eb3:0.75 Eb3:1 C4 Bb3"
+        ],
+        [
+          "Bb",
+          "_:1 . Bb3:1 Ab3 G3 Ab3"
+        ],
+        [
+          "Abadd9",
+          "_ Eb3:1 Eb3:1 F3 Eb3 G3"
+        ],
+        [
+          "Gm7",
+          "_:1 . G3 F3 Eb3 D3 Eb3"
+        ],
+        [
+          "Cm7",
+          "_:1 . Eb3 Eb3:1 C4 Bb3"
+        ],
+        [
+          "F7",
+          "_ G3:1 G3:1 F3:1 G3"
+        ],
+        [
+          "Abadd9",
+          "Ab3 G3 Ab3 Ab3:1 G3 G3 Bb3"
+        ],
+        [
+          "Bbsus4 Bb",
+          "_:2.5 .:1.5"
+        ],
+        [
+          "Dbsus4 Db",
+          ".:1.5 Bb3 G4 F4 Eb4 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "refrain-1",
+      "kind": "chorus",
+      "bars": [
+        [
+          "Eb",
+          "_:1.5 Eb4 Eb4 Eb4 G4 G4"
+        ],
+        [
+          "Bb/D",
+          "_ F4:1 Bb3 G4 F4 Eb4 D4"
+        ],
+        [
+          "Cm7",
+          "Eb4:1.5 Eb4 Eb4 Eb4 Bb4 Bb4"
+        ],
+        [
+          "Gm7",
+          "_ F4:1 F4:1 G4:1 G4"
+        ],
+        [
+          "Abadd9",
+          "Ab4 G4 G4 Eb4:1 C4 C4 Eb4"
+        ],
+        [
+          "Eb",
+          "_:1.5 . Eb4:1 G4:1"
+        ],
+        [
+          "Abadd9 F/A",
+          "Ab4 Ab4 G4 Eb4:1 C5 Bb4 C5"
+        ],
+        [
+          "Bb7",
+          "Bb4:1 . Bb3 G4 F4 Eb4 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "response-1",
+      "kind": "chorus",
+      "bars": [
+        [
+          "Eb",
+          "_:1.5 Eb4 Eb4 Eb4 G4 G4"
+        ],
+        [
+          "Bb/D",
+          "_ F4:1 Bb3 G4 F4 Eb4 D4"
+        ],
+        [
+          "Cm7",
+          "Eb4:1.5 Eb4 Eb4 Eb4 Bb4 Bb4"
+        ],
+        [
+          "Gm7",
+          "_ F4:1 F4 F4 G4:1 G4"
+        ],
+        [
+          "Abadd9",
+          "Ab4 G4 G4 Eb4:1 C4:1 Eb4"
+        ],
+        [
+          "Eb",
+          "_:1.5 . Eb4:1 G4 Ab4"
+        ],
+        [
+          "Abadd9",
+          "_ G4 Eb4 Eb4:1 C4 C4 Ab4"
+        ],
+        [
+          "Bbsus4 Bb",
+          "_ G4:1 Eb4 C4 C4:1 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "turn",
+      "kind": "intro",
+      "bars": [
+        [
+          "Eb",
+          "_:2.75 .:0.25 F4 Eb4"
+        ],
+        [
+          "Bb",
+          "D4:1 . Bb3 Ab4 Ab4 Ab4 Ab4"
+        ]
+      ]
+    },
+    {
+      "id": "verse-2",
+      "kind": "verse",
+      "bars": [
+        [
+          "Eb",
+          "Ab4 G4:1 F4:0.75 F4:0.25 G4 Eb4 D4"
+        ],
+        [
+          "Bb/D",
+          "_ .:1 Bb3 Ab4 Ab4 Ab4 Ab4"
+        ],
+        [
+          "Cm7",
+          "Ab4 G4:1 F4:1 G4 Eb4:1"
+        ],
+        [
+          "Abadd9",
+          "_ .:1 Bb3 Ab4 Ab4 Ab4 Ab4"
+        ],
+        [
+          "Eb",
+          "G4:2 Eb4 C4 G4 F4"
+        ],
+        [
+          "Bb/D",
+          "_:1 G4 F4:1 D4 D4 Eb4"
+        ],
+        [
+          "Cm7",
+          "_:2 .:1.5 Bb3"
+        ],
+        [
+          "Abadd9",
+          "Eb4 Eb4:1 F4:1 G4:1 G3"
+        ]
+      ]
+    },
+    {
+      "id": "climb-2",
+      "kind": "build",
+      "bars": [
+        [
+          "Cm7",
+          "Eb4:0.75 .:0.25 C4 Bb3 Eb4:1 Eb4:0.75 .:0.25"
+        ],
+        [
+          "Bb",
+          "Eb4:1 Bb3:1 Eb4 Eb4:1 Eb4"
+        ],
+        [
+          "Abadd9",
+          "G4:0.75 .:0.25 Eb4 Bb3 G4:1.5 G4"
+        ],
+        [
+          "Eb Bb/D",
+          "F4:1.5 Eb4:1 D4:1 C4"
+        ],
+        [
+          "Cm7",
+          "_ . C4:1 Eb4:0.75 .:0.25 C4 Bb3"
+        ],
+        [
+          "F7",
+          "_:1 Bb3:1 G4 F4 C4 Eb4"
+        ],
+        [
+          "Abadd9",
+          "F4:1.5 Eb4:1 Eb4 C4 Bb3"
+        ],
+        [
+          "Bbsus4 Bb",
+          "_:1.5 Eb4:1 D4:1 F4"
+        ],
+        [
+          "Db",
+          "_:1 . Bb3 G4 F4 Eb4 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "refrain-2",
+      "kind": "chorus",
+      "bars": [
+        [
+          "Eb",
+          "_:1.5 Eb4 Eb4 Eb4 G4 G4"
+        ],
+        [
+          "Bb/D",
+          "_ F4:1 Bb3 G4 F4 Eb4 Eb4"
+        ],
+        [
+          "Cm7",
+          "_:1.5 Eb4 Eb4 Eb4 Bb4 Bb4"
+        ],
+        [
+          "Gm7",
+          "_ F4:1 F4 F4 G4:1 G4"
+        ],
+        [
+          "Abadd9",
+          "Ab4 G4 G4 Eb4:1 C4:1 Eb4"
+        ],
+        [
+          "Eb",
+          "_:1.5 . Eb4:1 G4 G4"
+        ],
+        [
+          "Abadd9 F/A",
+          "Ab4 Ab4 G4 Eb4:1 C5 Bb4 C5"
+        ],
+        [
+          "Bb7",
+          "Bb4:1 . Bb3 G4 F4 Eb4 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "response-2",
+      "kind": "chorus",
+      "bars": [
+        [
+          "Eb",
+          "_:1.5 Eb4 Eb4 Eb4 G4 G4"
+        ],
+        [
+          "Bb/D",
+          "_ F4:1 Bb3 G4 F4 Eb4 Eb4"
+        ],
+        [
+          "Cm7",
+          "_:1.5 Eb4 Eb4 Eb4 Bb4 Bb4"
+        ],
+        [
+          "Gm7",
+          "_ F4:1 F4:1 G4:1 G4"
+        ],
+        [
+          "Abadd9",
+          "Ab4:1 G4 Eb4 C4:1 C4 Eb4"
+        ],
+        [
+          "Eb",
+          "_:1 . Eb4 Eb4 Eb4 G4 Ab4"
+        ],
+        [
+          "Abadd9",
+          "_ G4 Eb4 Eb4:1 C4:1 Ab4"
+        ],
+        [
+          "Bbsus4 Bdim7",
+          "_ G4:1 Eb4 C4 C4:1 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "bridge",
+      "kind": "bridge",
+      "bars": [
+        [
+          "Cm7",
+          "_:1 Bb3:1 Bb3 Ab3 G3 Ab3"
+        ],
+        [
+          "Abadd9",
+          "_ G3:1 Eb3 Eb3 C3:1 C3"
+        ],
+        [
+          "Eb",
+          "Bb3:1 Bb3 G3:1 F3:1 G3"
+        ],
+        [
+          "Bb7",
+          "F3:1.5 Eb4 G4 G4 Ab4 Ab4"
+        ],
+        [
+          "Cm7",
+          "G4 Eb4 Eb4:2 F4 Eb4"
+        ],
+        [
+          "Abadd9",
+          "_:2 .:1 Bb4 Bb4"
+        ],
+        [
+          "Eb",
+          "_ Bb4:1 G4:1 F4:1 G4"
+        ],
+        [
+          "Bb7",
+          "F4:1.5 . G3 G3 Ab3 Ab3"
+        ]
+      ]
+    },
+    {
+      "id": "dialogue",
+      "kind": "bridge",
+      "bars": [
+        [
+          "Cm7",
+          "G3 F3 Eb3:1 Bb4 Ab4 G4 Ab4"
+        ],
+        [
+          "Abadd9",
+          "G4 Eb4 Eb4:1 Bb3 Bb3 Bb3 Bb3"
+        ],
+        [
+          "Eb",
+          "C4 Bb3:1.5 Bb4 Bb4 Bb4 Bb4"
+        ],
+        [
+          "Bb7",
+          "C5 Bb4:1 Bb3 Bb3 Bb3:1 C4"
+        ],
+        [
+          "Cm7",
+          "_ Eb4:1 Bb4 Bb4:1 Bb4 C5"
+        ],
+        [
+          "Abadd9",
+          "_ Eb5:1.5 F4 Eb4 Bb3:1"
+        ],
+        [
+          "Bbsus4",
+          "_:1 Bb3 Eb4:1 D4:1 F4"
+        ],
+        [
+          "Bb Bdim7",
+          "_:1.5 Bb3 G4 F4 Eb4 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "hush",
+      "kind": "quiet",
+      "bars": [
+        [
+          "Eb",
+          "_:1.5 Eb4 Eb4 Eb4 G4 G4"
+        ],
+        [
+          "Bb/D",
+          "_ F4:1 Eb4 G4 F4 Eb4 D4"
+        ],
+        [
+          "Cm7",
+          "Eb4:1 . Eb4:1 Eb4 . Bb4"
+        ],
+        [
+          "Bbsus4",
+          "_ F4:1 F4 F4 G4:1 G4"
+        ],
+        [
+          "Abadd9",
+          "Ab4 G4 G4 Eb4:1 C4 Eb4 Eb4"
+        ],
+        [
+          "Eb",
+          "_:1.5 Eb4:1 . G4 G4"
+        ],
+        [
+          "Abadd9",
+          "Ab4 G4 Eb4 Eb4:1 C5 Bb4 C5"
+        ],
+        [
+          "Bb",
+          "Bb4:1 . Bb3 G4 F4 Eb4 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "final",
+      "kind": "finale",
+      "bars": [
+        [
+          "Eb",
+          "_:1 . Eb4:1 Eb4 G4 G4"
+        ],
+        [
+          "Bb/D",
+          "_ F4:1 Bb3 G4 F4 Eb4 D4"
+        ],
+        [
+          "Cm7",
+          "Eb4:1.5 Eb4 Eb4 Eb4 Bb4 Bb4"
+        ],
+        [
+          "Gm7",
+          "_:1.5 G4:1 G4 Bb4 Bb4"
+        ],
+        [
+          "Abadd9",
+          "C5 Eb4:1 C4:1 Ab4:1 Ab4"
+        ],
+        [
+          "Eb",
+          "G4:1.5 C4 Eb4 Eb4 G4 Ab4"
+        ],
+        [
+          "Abadd9",
+          "_ G4 Eb4 Eb4:1 Bb3:1 Ab4"
+        ],
+        [
+          "Bbsus4 Bb",
+          "_ G4:1 Eb4 C4:1 C4 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "coda",
+      "kind": "coda",
+      "bars": [
+        [
+          "Eb",
+          "_:4"
+        ],
+        [
+          "Bb/D",
+          "_:1.5 G4 Ab4:1 Ab4:1"
+        ],
+        [
+          "Cm7",
+          "G4 Ab4 G4:1.5 C4 F4 Eb4"
+        ],
+        [
+          "Bbsus4 Bb",
+          "_:2 C4 Bb4:1.5"
+        ],
+        [
+          "Abadd9",
+          "_ Ab4 G4 Ab4:1 G4 F4 Eb4"
+        ],
+        [
+          "Eb",
+          "_:2 G4:2"
+        ],
+        [
+          "Abadd9",
+          "Bb4:4"
+        ],
+        [
+          "Bbsus4 Bb",
+          "Ab4:2 G4:1.5 Eb4"
+        ]
+      ]
+    },
+    {
+      "id": "resolve",
+      "kind": "coda",
+      "bars": [
+        [
+          "Eb",
+          "Eb4:4"
+        ],
+        [
+          "Eb",
+          "_:3.25 .:0.75"
+        ]
+      ]
+    }
+  ]
+}

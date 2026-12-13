@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "title": "南エリアを歩く",
+  "composer": "Toby Fox / 足立美奈子",
+  "style": "philharmonic",
+  "seed": 1234,
+  "backend": "portable",
+  "melody": "octave",
+  "arrangements": {
+    "philharmonic": {
+      "overrides": {
+        "ensemble": {
+          "register": "source",
+          "density": 0.468,
+          "clearance": 3,
+          "lead_db": 0.7
+        },
+        "sections": {
+          "intro": {
+            "leads": [
+              "piano",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "verse": {
+            "leads": [
+              "piano",
+              "solo",
+              "flute"
+            ],
+            "freedom": 0
+          },
+          "build": {
+            "leads": [
+              "flute",
+              "solo",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "chorus": {
+            "leads": [
+              "violin1",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "bridge": {
+            "leads": [
+              "clarinet",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "quiet": {
+            "leads": [
+              "piano",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "finale": {
+            "leads": [
+              "firsts",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "coda": {
+            "leads": [
+              "piano",
+              "clarinet"
+            ],
+            "freedom": 0
+          }
+        },
+        "mix": {
+          "room": 0.73
+        }
+      },
+      "sections": {
+        "intro-1": {
+          "intensity": 0.74
+        },
+        "verse-3": {
+          "intensity": 0.84
+        },
+        "build-7": {
+          "intensity": 0.94
+        },
+        "chorus-11": {
+          "intensity": 0.99
+        },
+        "bridge-18": {
+          "intensity": 0.93
+        },
+        "quiet-22": {
+          "intensity": 0.75
+        },
+        "verse-24": {
+          "intensity": 0.77
+        },
+        "verse-26": {
+          "intensity": 0.88
+        },
+        "build-30": {
+          "intensity": 0.98
+        },
+        "finale-34": {
+          "intensity": 1.06
+        },
+        "chorus-41": {
+          "intensity": 0.96
+        },
+        "quiet-45": {
+          "intensity": 0.79
+        },
+        "coda-47": {
+          "intensity": 0.68
+        }
+      }
+    },
+    "acg-symphonic": {
+      "overrides": {
+        "ensemble": {
+          "register": "source",
+          "density": 0.623,
+          "clearance": 2,
+          "lead_db": 0.36
+        },
+        "sections": {
+          "intro": {
+            "leads": [
+              "cellosolo",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "verse": {
+            "leads": [
+              "solo",
+              "flute"
+            ],
+            "freedom": 0
+          },
+          "build": {
+            "leads": [
+              "violin1",
+              "flute"
+            ],
+            "freedom": 0
+          },
+          "chorus": {
+            "leads": [
+              "violin1",
+              "firsts"
+            ],
+            "freedom": 0
+          },
+          "bridge": {
+            "leads": [
+              "solo",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "quiet": {
+            "leads": [
+              "clarinet",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "finale": {
+            "leads": [
+              "firsts",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "coda": {
+            "leads": [
+              "cellosolo",
+              "solo"
+            ],
+            "freedom": 0
+          }
+        }
+      },
+      "sections": {
+        "intro-1": {
+          "intensity": 0.74
+        },
+        "verse-3": {
+          "intensity": 0.84
+        },
+        "build-7": {
+          "intensity": 0.94
+        },
+        "chorus-11": {
+          "intensity": 0.99
+        },
+        "bridge-18": {
+          "intensity": 0.93
+        },
+        "quiet-22": {
+          "intensity": 0.75
+        },
+        "verse-24": {
+          "intensity": 0.77
+        },
+        "verse-26": {
+          "intensity": 0.88
+        },
+        "build-30": {
+          "intensity": 0.98
+        },
+        "finale-34": {
+          "intensity": 1.06
+        },
+        "chorus-41": {
+          "intensity": 0.96
+        },
+        "quiet-45": {
+          "intensity": 0.79
+        },
+        "coda-47": {
+          "intensity": 0.68
+        }
+      }
+    }
+  }
+}

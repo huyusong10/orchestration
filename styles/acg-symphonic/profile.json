@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "id": "acg-symphonic",
+  "performance": {
+    "gate": 0.965,
+    "timing": 0.65,
+    "release": 0.76
+  },
+  "mix": {
+    "room": 0.93,
+    "air_db": 1.05,
+    "gains": {
+      "short": 0.85,
+      "wind": 1.65,
+      "harp": 1,
+      "brass": -0.85,
+      "metal": 0.65,
+      "melody": 2.4,
+      "reed": 2.3,
+      "fanfare": 1.6,
+      "bass": 2.5
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "solo",
+        "clarinet",
+        "cellosolo"
+      ],
+      "layers": [
+        "pedal",
+        "canopy",
+        "harp",
+        "answer"
+      ],
+      "intensity": 0.88,
+      "freedom": 0.36
+    },
+    "verse": {
+      "leads": [
+        "solo",
+        "clarinet",
+        "cellosolo"
+      ],
+      "layers": [
+        "pedal",
+        "canopy",
+        "pizzicato",
+        "answer"
+      ],
+      "intensity": 0.67,
+      "freedom": 0.45
+    },
+    "build": {
+      "leads": [
+        "violin1",
+        "solo",
+        "viola"
+      ],
+      "layers": [
+        "pedal",
+        "canopy",
+        "bass_steps",
+        "harp",
+        "shimmer"
+      ],
+      "intensity": 0.86,
+      "freedom": 0.36
+    },
+    "chorus": {
+      "leads": [
+        "firsts",
+        "violin1",
+        "clarinet"
+      ],
+      "layers": [
+        "pedal",
+        "canopy",
+        "bass_steps",
+        "brass",
+        "answer",
+        "drums",
+        "echo",
+        "harp"
+      ],
+      "intensity": 0.97,
+      "freedom": 0.26
+    },
+    "bridge": {
+      "leads": [
+        "cellosolo",
+        "solo",
+        "clarinet"
+      ],
+      "layers": [
+        "pedal",
+        "canopy",
+        "harp",
+        "answer"
+      ],
+      "intensity": 0.8,
+      "freedom": 0.58
+    },
+    "quiet": {
+      "leads": [
+        "solo",
+        "clarinet",
+        "cellosolo"
+      ],
+      "layers": [
+        "pedal",
+        "harp",
+        "canopy"
+      ],
+      "intensity": 0.55,
+      "freedom": 0.18
+    },
+    "finale": {
+      "leads": [
+        "firsts",
+        "violin1",
+        "clarinet"
+      ],
+      "layers": [
+        "pedal",
+        "canopy",
+        "brass",
+        "drums",
+        "echo",
+        "skipping",
+        "bass_steps",
+        "answer",
+        "shimmer"
+      ],
+      "intensity": 1.12,
+      "freedom": 0.32
+    },
+    "coda": {
+      "leads": [
+        "violin1",
+        "cellosolo",
+        "clarinet"
+      ],
+      "layers": [
+        "pedal",
+        "canopy",
+        "harp",
+        "echo"
+      ],
+      "intensity": 0.83,
+      "freedom": 0.44
+    }
+  },
+  "ensemble": {
+    "handoff": "section",
+    "register": "phrase",
+    "density": 0.75,
+    "answers": "space",
+    "clearance": 3,
+    "motifs": true,
+    "lead_db": 0.55,
+    "fallback": "section"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "title": "spiral · 星轨音乐会 V4",
+  "composer": "HIROYA HIRAI / LONGMAN",
+  "style": "stage-grand",
+  "melody": "octave",
+  "backend": "portable",
+  "seed": 1227,
+  "arrangements": {
+    "stage-grand": {
+      "script": true,
+      "sections": {
+        "prologue": {
+          "leads": [
+            "piano"
+          ],
+          "intensity": 0.82
+        },
+        "overture": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.14
+        },
+        "curtain": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.02
+        },
+        "verse-1": {
+          "leads": [
+            "clarinet"
+          ],
+          "intensity": 0.885
+        },
+        "climb-1": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 0.988
+        },
+        "refrain-1": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.08
+        },
+        "response-1": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.06
+        },
+        "turn": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.0
+        },
+        "verse-2": {
+          "leads": [
+            "solo"
+          ],
+          "intensity": 0.975
+        },
+        "climb-2": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.04
+        },
+        "refrain-2": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.112
+        },
+        "response-2": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.081
+        },
+        "bridge": {
+          "leads": [
+            "cellosolo"
+          ],
+          "intensity": 0.955
+        },
+        "dialogue": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.04
+        },
+        "hush": {
+          "leads": [
+            "piano"
+          ],
+          "intensity": 0.73
+        },
+        "final": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.18
+        },
+        "reprise": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.14
+        },
+        "coda": {
+          "leads": [
+            "violin1"
+          ],
+          "intensity": 1.04
+        },
+        "salute": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.13
+        },
+        "resolve": {
+          "leads": [
+            "firsts"
+          ],
+          "intensity": 1.0
+        }
+      }
+    }
+  }
+}

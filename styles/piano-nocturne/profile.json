@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "id": "piano-nocturne",
+  "performance": {
+    "gate": 0.93,
+    "timing": 1.18,
+    "release": 0.95
+  },
+  "mix": {
+    "room": 0.5,
+    "air_db": -0.86,
+    "gains": {
+      "piano": 1.7,
+      "strings": -6.1
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [
+        "keys"
+      ],
+      "intensity": 0.79,
+      "freedom": 0.16
+    },
+    "verse": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [
+        "keys"
+      ],
+      "intensity": 0.67,
+      "freedom": 0.36
+    },
+    "build": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [
+        "keys",
+        "canopy"
+      ],
+      "intensity": 0.85,
+      "freedom": 0.5
+    },
+    "chorus": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [
+        "keys",
+        "canopy"
+      ],
+      "intensity": 0.93,
+      "freedom": 0.19
+    },
+    "bridge": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [
+        "keys"
+      ],
+      "intensity": 0.77,
+      "freedom": 0.62
+    },
+    "quiet": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [
+        "keys"
+      ],
+      "intensity": 0.54,
+      "freedom": 0.18
+    },
+    "finale": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [
+        "keys",
+        "canopy"
+      ],
+      "intensity": 1.08,
+      "freedom": 0.32
+    },
+    "coda": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [
+        "keys"
+      ],
+      "intensity": 0.72,
+      "freedom": 0.2
+    }
+  }
+}

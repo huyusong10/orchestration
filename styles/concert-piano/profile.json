@@ -1,0 +1,86 @@
+{
+  "id": "concert-piano",
+  "version": 1,
+  "phrasing": "recital",
+  "performance": {
+    "gate": 0.934,
+    "timing": 0.58,
+    "release": 0.71,
+    "piano_width": 0.645
+  },
+  "mix": {
+    "room": 1.04,
+    "air_db": 1.16,
+    "presence_db": -1.9,
+    "warmth_db": 1.46,
+    "gains": {
+      "piano": 0.7
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [],
+      "intensity": 0.79,
+      "freedom": 0
+    },
+    "verse": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [],
+      "intensity": 0.85,
+      "freedom": 0.47
+    },
+    "build": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [],
+      "intensity": 0.996,
+      "freedom": 0.47
+    },
+    "chorus": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [],
+      "intensity": 1.05,
+      "freedom": 0.47
+    },
+    "bridge": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [],
+      "intensity": 0.945,
+      "freedom": 0.47
+    },
+    "quiet": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [],
+      "intensity": 0.805,
+      "freedom": 0
+    },
+    "finale": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [],
+      "intensity": 1.19,
+      "freedom": 0.47
+    },
+    "coda": {
+      "leads": [
+        "piano"
+      ],
+      "layers": [],
+      "intensity": 1.09,
+      "freedom": 0.47
+    }
+  }
+}

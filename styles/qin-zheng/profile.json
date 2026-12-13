@@ -1,0 +1,101 @@
+{
+  "id": "qin-zheng",
+  "version": 1,
+  "phrasing": "duet",
+  "performance": {
+    "gate": 0.921,
+    "release": 0.49,
+    "timing": 0.46
+  },
+  "mix": {
+    "room": 0.68,
+    "air_db": -0.21,
+    "presence_db": -1.1,
+    "warmth_db": 0.58,
+    "gains": {
+      "guqin": 0.25,
+      "guzheng": 0.272
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "guqin",
+        "guzheng"
+      ],
+      "layers": [],
+      "intensity": 0.817,
+      "freedom": 0
+    },
+    "verse": {
+      "leads": [
+        "guqin",
+        "guzheng"
+      ],
+      "layers": [],
+      "intensity": 0.941,
+      "freedom": 0.04
+    },
+    "build": {
+      "leads": [
+        "guzheng",
+        "guqin"
+      ],
+      "layers": [],
+      "intensity": 0.99,
+      "freedom": 0.18
+    },
+    "chorus": {
+      "leads": [
+        "guzheng",
+        "guqin"
+      ],
+      "layers": [],
+      "intensity": 1.067,
+      "freedom": 0.04
+    },
+    "bridge": {
+      "leads": [
+        "guqin",
+        "guzheng"
+      ],
+      "layers": [],
+      "intensity": 0.958,
+      "freedom": 0.204
+    },
+    "quiet": {
+      "leads": [
+        "guqin"
+      ],
+      "layers": [],
+      "intensity": 0.788,
+      "freedom": 0
+    },
+    "finale": {
+      "leads": [
+        "guzheng"
+      ],
+      "layers": [],
+      "intensity": 1.205,
+      "freedom": 0.14
+    },
+    "coda": {
+      "leads": [
+        "guzheng",
+        "guqin"
+      ],
+      "layers": [],
+      "intensity": 1.026,
+      "freedom": 0.084
+    }
+  },
+  "ensemble": {
+    "handoff": "phrase",
+    "register": "phrase",
+    "density": 0.58,
+    "answers": "space",
+    "clearance": 3,
+    "motifs": false,
+    "lead_db": 0.8
+  }
+}

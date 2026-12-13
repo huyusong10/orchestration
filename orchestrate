@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+if ! command -v uv >/dev/null 2>&1; then
+    PATH="$PATH:$HOME/.local/bin"
+    export PATH
+fi
+if ! command -v uv >/dev/null 2>&1; then
+    echo "请安装 uv，或在已安装依赖的 Python 3.12 环境中运行 python -m orchestra。" >&2
+    exit 1
+fi
+exec uv run --frozen --python 3.12 python -m orchestra "$@"

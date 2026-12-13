@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "title": "M@STERPIECE 春香ソロ・リミックス",
+  "composer": "THE IDOLM@STER",
+  "style": "philharmonic",
+  "seed": 1233,
+  "backend": "portable",
+  "melody": "octave",
+  "arrangements": {
+    "philharmonic": {
+      "overrides": {
+        "ensemble": {
+          "register": "source",
+          "density": 0.79,
+          "clearance": 3,
+          "lead_db": 1.44
+        },
+        "sections": {
+          "intro": {
+            "leads": [
+              "piano",
+              "clarinet",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "verse": {
+            "leads": [
+              "solo",
+              "oboe",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "build": {
+            "leads": [
+              "violin1",
+              "oboe",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "chorus": {
+            "leads": [
+              "violin1",
+              "firsts",
+              "solo",
+              "trumpet"
+            ],
+            "freedom": 0
+          },
+          "bridge": {
+            "leads": [
+              "solo",
+              "flute",
+              "clarinet"
+            ],
+            "freedom": 0
+          },
+          "finale": {
+            "leads": [
+              "firsts",
+              "trumpet",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "coda": {
+            "leads": [
+              "solo",
+              "piano"
+            ],
+            "freedom": 0
+          }
+        },
+        "mix": {
+          "room": 0.71
+        }
+      },
+      "sections": {
+        "intro-1": {
+          "intensity": 0.79
+        },
+        "build-9": {
+          "intensity": 0.96
+        },
+        "chorus-12": {
+          "intensity": 1.04
+        },
+        "verse-21": {
+          "intensity": 0.82
+        },
+        "chorus-47": {
+          "intensity": 1.08
+        },
+        "chorus-55": {
+          "intensity": 1.1
+        },
+        "verse-73": {
+          "intensity": 0.84
+        },
+        "chorus-90": {
+          "intensity": 1.09
+        },
+        "bridge-106": {
+          "intensity": 0.89
+        },
+        "build-127": {
+          "intensity": 1.0
+        },
+        "finale-138": {
+          "intensity": 1.16
+        },
+        "chorus-146": {
+          "intensity": 1.14
+        },
+        "quiet-172": {
+          "intensity": 0.78
+        }
+      }
+    },
+    "acg-symphonic": {
+      "overrides": {
+        "ensemble": {
+          "register": "source",
+          "density": 0.9450000000000001,
+          "clearance": 2,
+          "lead_db": 1.35
+        },
+        "sections": {
+          "intro": {
+            "leads": [
+              "violin1",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "verse": {
+            "leads": [
+              "violin1",
+              "solo"
+            ],
+            "freedom": 0
+          },
+          "build": {
+            "leads": [
+              "solo",
+              "firsts"
+            ],
+            "freedom": 0
+          },
+          "chorus": {
+            "leads": [
+              "firsts",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "bridge": {
+            "leads": [
+              "solo",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "finale": {
+            "leads": [
+              "firsts",
+              "violin1"
+            ],
+            "freedom": 0
+          },
+          "coda": {
+            "leads": [
+              "violin1",
+              "cellosolo"
+            ],
+            "freedom": 0
+          }
+        }
+      },
+      "sections": {
+        "intro-1": {
+          "intensity": 0.79
+        },
+        "build-9": {
+          "intensity": 0.96
+        },
+        "chorus-12": {
+          "intensity": 1.04
+        },
+        "verse-21": {
+          "intensity": 0.82
+        },
+        "chorus-47": {
+          "intensity": 1.08
+        },
+        "chorus-55": {
+          "intensity": 1.1
+        },
+        "verse-73": {
+          "intensity": 0.84
+        },
+        "chorus-90": {
+          "intensity": 1.09
+        },
+        "bridge-106": {
+          "intensity": 0.89
+        },
+        "build-127": {
+          "intensity": 1.0
+        },
+        "finale-138": {
+          "intensity": 1.16
+        },
+        "chorus-146": {
+          "intensity": 1.14
+        },
+        "quiet-172": {
+          "intensity": 0.78
+        }
+      }
+    }
+  }
+}

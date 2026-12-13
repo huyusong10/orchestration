@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "intimate-chamber",
+  "performance": {
+    "gate": 0.975,
+    "timing": 1.12,
+    "release": 0.87
+  },
+  "mix": {
+    "room": 0.51,
+    "air_db": -1.05,
+    "gains": {
+      "reed": 0.1,
+      "harp": 1.45,
+      "melody": 0.4,
+      "short": -1.4
+    }
+  },
+  "sections": {
+    "intro": {
+      "leads": [
+        "solo",
+        "oboe"
+      ],
+      "layers": [
+        "harp"
+      ],
+      "intensity": 0.63,
+      "freedom": 0.38
+    },
+    "verse": {
+      "leads": [
+        "oboe",
+        "solo"
+      ],
+      "layers": [
+        "harp",
+        "pizzicato"
+      ],
+      "intensity": 0.68,
+      "freedom": 0.54
+    },
+    "build": {
+      "leads": [
+        "cello",
+        "solo"
+      ],
+      "layers": [
+        "harp",
+        "answer"
+      ],
+      "intensity": 0.76,
+      "freedom": 0.47
+    },
+    "chorus": {
+      "leads": [
+        "solo",
+        "oboe"
+      ],
+      "layers": [
+        "harp",
+        "pizzicato",
+        "answer"
+      ],
+      "intensity": 0.85,
+      "freedom": 0.3
+    },
+    "bridge": {
+      "leads": [
+        "cello",
+        "clarinet"
+      ],
+      "layers": [
+        "harp"
+      ],
+      "intensity": 0.67,
+      "freedom": 0.5
+    },
+    "quiet": {
+      "leads": [
+        "clarinet"
+      ],
+      "layers": [
+        "harp"
+      ],
+      "intensity": 0.47,
+      "freedom": 0.12
+    },
+    "finale": {
+      "leads": [
+        "solo"
+      ],
+      "layers": [
+        "harp",
+        "pizzicato",
+        "answer"
+      ],
+      "intensity": 0.95,
+      "freedom": 0.5
+    },
+    "coda": {
+      "leads": [
+        "oboe"
+      ],
+      "layers": [
+        "harp"
+      ],
+      "intensity": 0.59,
+      "freedom": 0.17
+    }
+  }
+}
